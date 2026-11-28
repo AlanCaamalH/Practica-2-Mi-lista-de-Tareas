@@ -1,5 +1,5 @@
 // Cambia esta dirección por la URL pública de tu backend después de desplegarlo.
-const API_BASE = "https://practica-2-mi-lista-de-tareas.onrender.com/";
+const API_BASE = "https://practica-2-mi-lista-de-tareas.onrender.com";
 const STORAGE_KEY = "mis_tareas_practica2";
 const form = document.querySelector("#taskForm");
 const input = document.querySelector("#taskInput");
