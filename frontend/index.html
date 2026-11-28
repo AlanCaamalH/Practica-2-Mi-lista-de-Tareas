@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3157d5">
+  <meta name="description" content="Organiza tus actividades con Mi Lista de Tareas.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Mi Lista de Tareas</title>
+</head>
+<body>
+  <section id="splash" class="splash">
+    <div class="splash-mark">✓</div>
+    <h1>Mi Lista de Tareas</h1>
+    <p>Organiza tu día, paso a paso</p>
+    <div class="loader"></div>
+  </section>
+
+  <main id="home" class="app hidden">
+    <header class="top">
+      <div><span class="eyebrow">TU ORGANIZACIÓN DIARIA</span><h1>Mi Lista de Tareas</h1>
+      <p id="serverMessage">Tus actividades en un solo lugar.</p></div>
+      <span class="app-mark">✓</span>
+    </header>
+
+    <section class="panel">
+      <h2>Nueva tarea</h2>
+      <form id="taskForm">
+        <input id="taskInput" type="text" maxlength="100" placeholder="¿Qué necesitas hacer?" required>
+        <button type="submit">Agregar</button>
+      </form>
+      <div class="actions">
+        <button id="notifyBtn" class="secondary" type="button">Activar notificaciones</button>
+        <button id="locationBtn" class="secondary" type="button">Obtener ubicación</button>
+      </div>
+      <p id="deviceMessage" class="small-note">Las funciones del dispositivo requieren permiso y conexión segura (HTTPS).</p>
+    </section>
+
+    <section class="panel">
+      <div class="list-heading"><h2>Mis tareas</h2><span id="counter">0 pendientes</span></div>
+      <ul id="taskList" class="task-list"></ul>
+      <p id="emptyState" class="empty">Todavía no tienes tareas. Agrega la primera.</p>
+      <button id="clearDoneBtn" class="text-button" type="button">Eliminar tareas completadas</button>
+    </section>
+
+    <section class="panel remote-panel">
+      <h2>Información del servidor</h2>
+      <p id="remoteInfo">Consultando información remota...</p>
+      <button id="refreshRemoteBtn" class="secondary" type="button">Actualizar información</button>
+    </section>
+    <footer>Mi Lista de Tareas · Los datos locales se guardan en este dispositivo.</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>

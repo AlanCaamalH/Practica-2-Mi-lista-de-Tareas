@@ -1,0 +1,13 @@
+{
+  "name": "mi-lista-tareas-api",
+  "version": "1.0.0",
+  "description": "Backend sencillo para la pr\u00e1ctica 2 de PWA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
